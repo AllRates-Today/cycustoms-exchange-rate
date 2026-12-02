@@ -32,53 +32,53 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Cyprus Department of Customs and Excise — 43 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Cyprus Department of Customs and Excise — 43 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | AED | monthly | 4.1205 |
-| EUR | AUD | monthly | 1.5971 |
-| EUR | BHD | monthly | 0.4219 |
-| EUR | BRL | monthly | 5.6432 |
-| EUR | BYN | monthly | 3.3364 |
-| EUR | CAD | monthly | 1.5779 |
-| EUR | CHF | monthly | 0.9256 |
-| EUR | CNY | monthly | 7.4999 |
-| EUR | CZK | monthly | 24.262 |
-| EUR | DKK | monthly | 7.4746 |
-| EUR | EGP | monthly | 61.0142 |
-| EUR | GBP | monthly | 0.83825 |
-| EUR | HKD | monthly | 8.8155 |
-| EUR | HUF | monthly | 365 |
-| EUR | IDR | monthly | 20269.17 |
-| EUR | ILS | monthly | 3.4641 |
-| EUR | INR | monthly | 106.1265 |
-| EUR | ISK | monthly | 136.2 |
-| EUR | JOD | monthly | 0.7955 |
-| EUR | JPY | monthly | 177.36 |
-| EUR | KRW | monthly | 1489.15 |
-| EUR | KWD | monthly | 0.348 |
-| EUR | LBP | monthly | 100994.9376 |
-| EUR | MXN | monthly | 20.7632 |
-| EUR | MYR | monthly | 4.5843 |
-| EUR | NOK | monthly | 10.512 |
-| EUR | NZD | monthly | 1.9735 |
-| EUR | OMR | monthly | 0.432 |
-| EUR | PHP | monthly | 71.121 |
-| EUR | PLN | monthly | 4.3635 |
-| EUR | QAR | monthly | 4.0841 |
-| EUR | RON | monthly | 5.3365 |
-| EUR | RSD | monthly | 117.4434 |
-| EUR | RUB | monthly | 91.433 |
-| EUR | SAR | monthly | 4.2075 |
-| EUR | SEK | monthly | 11.0975 |
-| EUR | SGD | monthly | 1.4348 |
-| EUR | THB | monthly | 37.718 |
-| EUR | TRY | monthly | 55.7233 |
-| EUR | TWD | monthly | 36.3699 |
-| EUR | UAH | monthly | 50.716 |
-| EUR | USD | monthly | 1.1234 |
-| EUR | ZAR | monthly | 18.393 |
+| EUR | AED | monthly | 4.028 |
+| EUR | AUD | monthly | 1.6294 |
+| EUR | BHD | monthly | 0.4124 |
+| EUR | BRL | monthly | 6.3818 |
+| EUR | BYN | monthly | 3.2946 |
+| EUR | CAD | monthly | 1.569 |
+| EUR | CHF | monthly | 0.9243 |
+| EUR | CNY | monthly | 7.3126 |
+| EUR | CZK | monthly | 24.386 |
+| EUR | DKK | monthly | 7.4744 |
+| EUR | EGP | monthly | 58.9703 |
+| EUR | GBP | monthly | 0.8329 |
+| EUR | HKD | monthly | 8.6063 |
+| EUR | HUF | monthly | 368.4 |
+| EUR | IDR | monthly | 20020.71 |
+| EUR | ILS | monthly | 3.5981 |
+| EUR | INR | monthly | 102.4905 |
+| EUR | ISK | monthly | 137 |
+| EUR | JOD | monthly | 0.7776 |
+| EUR | JPY | monthly | 174.85 |
+| EUR | KRW | monthly | 1461.3 |
+| EUR | KWD | monthly | 0.3419 |
+| EUR | LBP | monthly | 98590.7893 |
+| EUR | MXN | monthly | 20.3738 |
+| EUR | MYR | monthly | 4.5144 |
+| EUR | NOK | monthly | 10.6045 |
+| EUR | NZD | monthly | 1.9951 |
+| EUR | OMR | monthly | 0.4223 |
+| EUR | PHP | monthly | 69.832 |
+| EUR | PLN | monthly | 4.4118 |
+| EUR | QAR | monthly | 3.9923 |
+| EUR | RON | monthly | 5.3467 |
+| EUR | RSD | monthly | 117.632 |
+| EUR | RUB | monthly | 90.3164 |
+| EUR | SAR | monthly | 4.113 |
+| EUR | SEK | monthly | 11.143 |
+| EUR | SGD | monthly | 1.4144 |
+| EUR | THB | monthly | 37.264 |
+| EUR | TRY | monthly | 55.3197 |
+| EUR | TWD | monthly | 36.1757 |
+| EUR | UAH | monthly | 49.4949 |
+| EUR | USD | monthly | 1.0968 |
+| EUR | ZAR | monthly | 18.8897 |
 
 </details>
 

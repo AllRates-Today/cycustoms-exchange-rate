@@ -1,6 +1,6 @@
 {
   "name": "cycustoms-exchange-rate",
-  "version": "1.3.34",
+  "version": "1.3.35",
   "description": "Official Cyprus Department of Customs and Excise (Cyprus) monthly exchange rates — 44 currencies vs EUR, history since 2008. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "cycustoms",
